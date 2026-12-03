@@ -123,6 +123,7 @@
               "candidates/update-resume",
               "candidates/resume-upload-issues",
               "candidates/hide-from-employer",
+              "candidates/hide-salary-from-employers",
               "candidates/delete-profile"
             ]
           },
