@@ -1,0 +1,63 @@
+---
+title: "What's the difference between basic and advanced proctoring in AI Screener?"
+description: "Basic proctoring watches the browser during the interview. Advanced proctoring (preview) reviews the recording for gaze and response patterns and only suggests findings for your review."
+---
+
+AI Screener always runs **basic proctoring** on every interview. **Advanced proctoring** is a preview of an optional layer that reviews the webcam recording afterward. It does not ask candidates to install anything, does not interrupt the interview, and does not decide the outcome for you — it only suggests what to look at.
+
+## Side-by-side
+
+| | Basic proctoring (live today) | Advanced proctoring (preview) |
+|---|---|---|
+| When it runs | During the interview | After the interview, on the recording |
+| What it watches | The browser (tab and window focus; paste into the text box is blocked) | The webcam recording — where they look, and how long they wait before answering |
+| What you see | The **Proctoring** shield on [AI Screener reports](https://cutshort.io/profile/ai-screener/reports) | A suggested status (for example “AI assistance likely”) plus timestamps you can open in the video |
+| Candidate install | Nothing extra | Nothing extra |
+| Does it stop or fail the interview? | No | No |
+| Does it change the score or auto-reject? | No — it flags for review | No — it only suggests findings |
+
+## What basic proctoring covers
+
+- **Leaving the interview tab or window.** Cutshort counts how often the candidate switches away. The report shield is **All good**, **Minor violation, but result can be trusted**, or **Violation. Manual review might be required.**
+- **Paste into the text answer box.** Paste and drop are blocked so a copied answer cannot be dropped in. Voice answers are the usual path for AI Screener.
+
+Basic proctoring does not analyse where the candidate is looking, or how evenly they pace their answers.
+
+## What advanced proctoring covers (preview)
+
+Advanced proctoring uses the same webcam recording you already get from AI Screener. Candidates do not install a browser extension or other tool.
+
+1. **Gaze analysis.** It looks for sustained looking away from the interview screen, and for reading-like movement while looking at that other place. Findings point you to moments in the video (for example “Screen reading likely at 04:38” or “Looking away … at 06:27”).
+2. **Response analysis.** It looks for unusually similar wait times before later answers — a pattern that can show up when someone is working from prepared text.
+
+It can also say there was **not enough clear footage** to run the check. That is not a failure for the candidate; it means this layer could not run on that recording.
+
+### Example review view (preview)
+
+The preview review shows a plain-language summary, the video, and a timeline. Jump links open the exact moments called out.
+
+<img
+  src="/images/advanced-proctoring-gaze-preview.png"
+  alt="Preview of advanced proctoring: summary of gaze and response findings, video of the candidate looking away from the interview screen with an arrow marking the look, and a color-coded question and answer timeline"
+/>
+
+In the frame above, the arrow marks the candidate looking away from the interview screen — the kind of moment gaze analysis surfaces for a human to review.
+
+## What advanced proctoring does *not* do
+
+- It does **not** detect a second person in the room (multiple faces). That is not part of this preview.
+- It does **not** listen for phones, keyboard sounds, or other audio events.
+- It does **not** judge whether the spoken answer is correct — scoring stays separate.
+- It does **not** auto-reject or change hiring decisions. You decide after watching the flagged moments.
+
+## How this fits your review
+
+Use **basic proctoring** on every report as a quick browser-integrity signal. When advanced proctoring is enabled for a workspace, treat its labels as **review suggestions**: open the timestamps, watch the clip, and decide whether the interview still stands.
+
+## If you want the preview on your workspace
+
+Advanced proctoring is not on by default. If you want it for your team, message us from chat on [cutshort.io](https://cutshort.io) or ask your Cutshort contact — we can enable it for your workspace when you are ready.
+
+## Related
+
+- [How to configure AI Screener for my roles?](/employers/configure-ai-screener)

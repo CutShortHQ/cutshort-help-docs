@@ -77,7 +77,10 @@
           },
           {
             "group": "AI Screener",
-            "pages": ["employers/configure-ai-screener"]
+            "pages": [
+              "employers/configure-ai-screener",
+              "employers/ai-screener-basic-vs-advanced-proctoring"
+            ]
           },
           {
             "group": "ATS",
