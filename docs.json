@@ -31,18 +31,11 @@
         "groups": [
           {
             "group": "Account",
-            "pages": [
-              "employers/account-not-approved",
-              "employers/invite-team-members"
-            ]
+            "pages": ["employers/account-not-approved"]
           },
           {
             "group": "Jobs",
-            "pages": [
-              "employers/post-job-build-pipeline",
-              "employers/how-to-create-a-pipeline-of-applications-on-my-job-on-cutshort",
-              "employers/keep-jobs-visible-to-candidates"
-            ]
+            "pages": ["employers/post-job-build-pipeline"]
           },
           {
             "group": "Talent database",
@@ -77,10 +70,7 @@
           },
           {
             "group": "AI Screener",
-            "pages": [
-              "employers/configure-ai-screener",
-              "employers/ai-screener-basic-vs-advanced-proctoring"
-            ]
+            "pages": ["employers/configure-ai-screener"]
           },
           {
             "group": "ATS",
@@ -123,6 +113,8 @@
           {
             "group": "Profile and privacy",
             "pages": [
+              "candidates/job-search-status",
+              "candidates/explore-jobs-without-being-visible",
               "candidates/update-resume",
               "candidates/resume-upload-issues",
               "candidates/hide-from-employer",
