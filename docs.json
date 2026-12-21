@@ -70,6 +70,7 @@
             "group": "Pricing and sales",
             "pages": [
               "employers/free-plan-limits",
+              "employers/free-plan-ending-for-recruitment-agencies",
               "employers/hiring-plans-pricing-and-callback",
               "employers/what-are-ai-credits",
               "employers/google-sheet-exports"
@@ -141,9 +142,7 @@
           },
           {
             "group": "Mobile",
-            "pages": [
-              "candidates/mobile-job-alerts"
-            ]
+            "pages": ["candidates/mobile-job-alerts"]
           }
         ]
       }
